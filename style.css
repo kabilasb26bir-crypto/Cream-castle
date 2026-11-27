@@ -1,0 +1,336 @@
+
+/* =================================
+   CREAM CASTLE - ICE CREAM WEBSITE
+   ================================= */
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8f2;
+    color: #4a3038;
+}
+
+/* Navigation Bar */
+
+header {
+    background: #ff85a2;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff0b5;
+}
+
+.cart {
+    background: white;
+    color: #ed477b;
+    padding: 11px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cart:hover {
+    background: #fff0b5;
+    transform: scale(1.05);
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    background: linear-gradient(
+        135deg,
+        #ffe1e9,
+        #fff0d9,
+        #ffd9e6
+    );
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+    color: #e84379;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    color: #63464f;
+}
+
+.hero img {
+    width: 340px;
+    max-width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 0 8px 25px rgba(220,80,130,0.2);
+    transition: 0.4s;
+}
+
+.hero img:hover {
+    transform: rotate(5deg) scale(1.05);
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #f45187;
+    color: white;
+    padding: 13px 27px;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d92e6a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(220,50,110,0.25);
+}
+
+/* Section Title */
+
+.section-title {
+    text-align: center;
+    padding: 50px 10px 15px;
+    font-size: 35px;
+    color: #e84379;
+}
+
+/* Products Section */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 28px;
+    padding: 35px 8% 60px;
+}
+
+/* Product Cards */
+
+.card {
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    border: 1px solid #ffe1e9;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(220,80,130,0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.04);
+}
+
+.card h3 {
+    margin: 16px 0 10px;
+    color: #e84379;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #755d64;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d93670;
+    margin: 15px;
+}
+
+/* About Section */
+
+.about {
+    background: linear-gradient(
+        135deg,
+        #ffe1e9,
+        #fff0d9
+    );
+    padding: 60px 12%;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.about h2 {
+    color: #e84379;
+    margin-bottom: 20px;
+    font-size: 34px;
+}
+
+.about p {
+    font-size: 17px;
+    color: #63464f;
+}
+
+/* Footer */
+
+footer {
+    background: #f45187;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero img {
+        width: 270px;
+        height: 270px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .products {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(200px, 1fr)
+        );
+        padding: 25px 5%;
+    }
+
+    .about {
+        padding: 40px 7%;
+    }
+}
+
+/* Small Mobile Screen */
+
+@media screen and (max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+        padding: 25px 8%;
+    }
+
+    .card img {
+        height: 210px;
+    }
+
+    .about h2 {
+        font-size: 27px;
+    }
+}
