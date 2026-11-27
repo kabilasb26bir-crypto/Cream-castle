@@ -1,144 +1,330 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cream Castle - Ice Cream Shop</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cream Castle - Ice Cream Shop</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-        body {
-            background: #fff8f0;
-            color: #333;
-        }
+body {
+    background: #fff8f0;
+    color: #542b25;
+}
 
-        header {
-            background: #ff85a2;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+header {
+    background: #ffb6c1;
+    padding: 20px;
+    text-align: center;
+}
 
-        header h1 {
-            font-size: 35px;
-        }
+header h1 {
+    font-size: 35px;
+    color: #842747;
+}
 
-        nav {
-            background: #ffb6c1;
-            padding: 15px;
-            text-align: center;
-        }
+nav {
+    margin-top: 15px;
+}
 
-        nav a {
-            color: #333;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
-        }
+nav a {
+    color: #542b25;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
 
-        .hero {
-            text-align: center;
-            padding: 40px 20px;
-        }
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg,#ffe0e9,#fff0d9);
+}
 
-        .hero img {
-            width: 80%;
-            max-width: 500px;
-            height: 250px;
-            object-fit: cover;
-            border-radius: 15px;
-        }
+.hero h2 {
+    font-size: 42px;
+    color: #a52a52;
+    margin-bottom: 15px;
+}
 
-        .hero h2 {
-            color: #e75480;
-            margin: 15px;
-        }
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
 
-        .products {
-            padding: 30px;
-            text-align: center;
-        }
+.btn {
+    background: #a52a52;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
 
-        .products h2 {
-            color: #e75480;
-            margin-bottom: 25px;
-        }
+.products {
+    padding: 50px 6%;
+    text-align: center;
+}
 
-        .product-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-        }
+.products h2 {
+    color: #a52a52;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
 
-        .product {
-            background: white;
-            padding: 15px;
-            border-radius: 15px;
-            box-shadow: 0 3px 10px #ddd;
-        }
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
 
-        .product img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
 
-        .product h3 {
-            margin: 12px;
-            color: #e75480;
-        }
+.card:hover {
+    transform: translateY(-7px);
+}
 
-        .product p {
-            margin: 10px;
-            font-weight: bold;
-        }
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
 
-        button {
-            background: #ff69b4;
-            color: white;
-            border: none;
-            padding: 10px 18px;
-            border-radius: 20px;
-            cursor: pointer;
-        }
+.card h3 {
+    margin: 15px 0 8px;
+}
 
-        button:hover {
-            background: #e75480;
-        }
+.price {
+    color: #e63968;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 12px;
+}
 
-        .cart {
-            background: white;
-            margin: 30px;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 3px 10px #ddd;
-        }
+.about {
+    background: #ffe0e9;
+    padding: 50px 10%;
+    text-align: center;
+}
 
-        .cart h2 {
-            color: #e75480;
-            margin-bottom: 15px;
-        }
+.about h2 {
+    color: #a52a52;
+    margin-bottom: 20px;
+}
 
-        .cart li {
-            margin: 10px 0;
-        }
+footer {
+    background: #842747;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
 
-        footer {
-            background: #ff85a2;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
-    </style>
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+</style>
 </head>
 
 <body>
+
+<header>
+    <h1>🍦 CREAM CASTLE 🍦</h1>
+    <p>Happiness in Every Scoop!</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Flavours</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Cream Castle!</h2>
+    <p>Discover your favourite ice cream flavours.</p>
+    <a href="#menu" class="btn">Explore Flavours</a>
+</section>
+
+<section class="products" id="menu">
+    <h2>🍨 Our Special Ice Creams 🍨</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500" alt="Vanilla">
+            <h3>Vanilla</h3>
+            <p>Classic creamy flavour</p>
+            <p class="price">₹80</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Chocolate">
+            <h3>Chocolate</h3>
+            <p>Rich chocolate delight</p>
+            <p class="price">₹100</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Strawberry">
+            <h3>Strawberry</h3>
+            <p>Sweet strawberry taste</p>
+            <p class="price">₹90</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500" alt="Mango">
+            <h3>Mango</h3>
+            <p>Fresh mango flavour</p>
+            <p class="price">₹90</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=500" alt="Butterscotch">
+            <h3>Butterscotch</h3>
+            <p>Crunchy caramel flavour</p>
+            <p class="price">₹100</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=500" alt="Blueberry">
+            <h3>Blueberry</h3>
+            <p>Berrylicious flavour</p>
+            <p class="price">₹120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=500" alt="Pistachio">
+            <h3>Pistachio</h3>
+            <p>Rich nutty flavour</p>
+            <p class="price">₹120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Black Currant">
+            <h3>Black Currant</h3>
+            <p>Sweet and tangy</p>
+            <p class="price">₹110</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?w=500" alt="Oreo">
+            <h3>Oreo</h3>
+            <p>Cookies and cream</p>
+            <p class="price">₹130</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Red Velvet">
+            <h3>Red Velvet</h3>
+            <p>Special creamy flavour</p>
+            <p class="price">₹140</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500" alt="Tender Coconut">
+            <h3>Tender Coconut</h3>
+            <p>Natural coconut taste</p>
+            <p class="price">₹100</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500" alt="Sitaphal">
+            <h3>Sitaphal</h3>
+            <p>Custard apple flavour</p>
+            <p class="price">₹120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Coffee">
+            <h3>Coffee</h3>
+            <p>Strong coffee flavour</p>
+            <p class="price">₹110</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=500" alt="Malai Kulfi">
+            <h3>Malai Kulfi</h3>
+            <p>Traditional Indian delight</p>
+            <p class="price">₹80</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500" alt="Pineapple">
+            <h3>Pineapple</h3>
+            <p>Tropical fruit flavour</p>
+            <p class="price">₹90</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Rajbhog">
+            <h3>Rajbhog</h3>
+            <p>Royal Indian flavour</p>
+            <p class="price">₹130</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500" alt="Kesar Pista">
+            <h3>Kesar Pista</h3>
+            <p>Saffron and pistachio</p>
+            <p class="price">₹140</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Choco Chip">
+            <h3>Choco Chip</h3>
+            <p>Chocolate chip magic</p>
+            <p class="price">₹120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500" alt="Watermelon">
+            <h3>Watermelon</h3>
+            <p>Refreshing fruity flavour</p>
+            <p class="price">₹80</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Royal Falooda">
+            <h3>Royal Falooda</h3>
+            <p>Rich royal dessert</p>
+            <p class="price">₹150</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Cream Castle</h2>
+    <p>
+        Welcome to Cream Castle! We serve delicious,
+        creamy and tasty ice creams with 20 amazing
+        flavours. Every scoop brings happiness!
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Cream Castle | All Rights Reserved</p>
+    <p>Made with ❤️ for Ice Cream Lovers</p>
+</footer>
+
+</body>
+</html>
