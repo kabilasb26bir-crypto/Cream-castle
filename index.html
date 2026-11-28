@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,6 +66,25 @@ nav a {
     text-decoration: none;
     border: none;
     cursor: pointer;
+}
+
+/* Order Now Button */
+.order-btn {
+    background: #842747;
+    color: white;
+    padding: 11px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #e63968;
+    transform: scale(1.05);
 }
 
 .products {
@@ -174,6 +194,7 @@ footer {
             <h3>Vanilla</h3>
             <p>Classic creamy flavour</p>
             <p class="price">₹80</p>
+            <button class="order-btn" onclick="orderNow('Vanilla',80)">Order Now</button>
         </div>
 
         <div class="card">
@@ -181,14 +202,15 @@ footer {
             <h3>Chocolate</h3>
             <p>Rich chocolate delight</p>
             <p class="price">₹100</p>
+            <button class="order-btn" onclick="orderNow('Chocolate',100)">Order Now</button>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500"
-     alt="Strawberry Ice Cream">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Strawberry Ice Cream">
             <h3>Strawberry</h3>
             <p>Sweet strawberry taste</p>
             <p class="price">₹90</p>
+            <button class="order-btn" onclick="orderNow('Strawberry',90)">Order Now</button>
         </div>
 
         <div class="card">
@@ -196,14 +218,15 @@ footer {
             <h3>Mango</h3>
             <p>Fresh mango flavour</p>
             <p class="price">₹90</p>
+            <button class="order-btn" onclick="orderNow('Mango',90)">Order Now</button>
         </div>
 
         <div class="card">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Butterscotch%20icecream%20including%20Honey.jpg"
-         alt="Butterscotch Ice Cream">
-    <h3>Butterscotch</h3>
-    <p>Crunchy caramel flavour</p>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Butterscotch%20icecream%20including%20Honey.jpg" alt="Butterscotch Ice Cream">
+            <h3>Butterscotch</h3>
+            <p>Crunchy caramel flavour</p>
             <p class="price">₹100</p>
+            <button class="order-btn" onclick="orderNow('Butterscotch',100)">Order Now</button>
         </div>
 
         <div class="card">
@@ -211,6 +234,7 @@ footer {
             <h3>Blueberry</h3>
             <p>Berrylicious flavour</p>
             <p class="price">₹120</p>
+            <button class="order-btn" onclick="orderNow('Blueberry',120)">Order Now</button>
         </div>
 
         <div class="card">
@@ -218,13 +242,15 @@ footer {
             <h3>Pistachio</h3>
             <p>Rich nutty flavour</p>
             <p class="price">₹120</p>
+            <button class="order-btn" onclick="orderNow('Pistachio',120)">Order Now</button>
         </div>
 
         <div class="card">
-            <img src="https://lajporiaicecream.shop/assets/products/webp/product-09.webp">
+            <img src="https://lajporiaicecream.shop/assets/products/webp/product-09.webp" alt="Black Currant">
             <h3>Black Currant</h3>
             <p>Sweet and tangy</p>
             <p class="price">₹110</p>
+            <button class="order-btn" onclick="orderNow('Black Currant',110)">Order Now</button>
         </div>
 
         <div class="card">
@@ -232,6 +258,7 @@ footer {
             <h3>Oreo</h3>
             <p>Cookies and cream</p>
             <p class="price">₹130</p>
+            <button class="order-btn" onclick="orderNow('Oreo',130)">Order Now</button>
         </div>
 
         <div class="card">
@@ -239,6 +266,7 @@ footer {
             <h3>Red Velvet</h3>
             <p>Special creamy flavour</p>
             <p class="price">₹140</p>
+            <button class="order-btn" onclick="orderNow('Red Velvet',140)">Order Now</button>
         </div>
 
         <div class="card">
@@ -246,6 +274,7 @@ footer {
             <h3>Sitaphal</h3>
             <p>Custard apple flavour</p>
             <p class="price">₹120</p>
+            <button class="order-btn" onclick="orderNow('Sitaphal',120)">Order Now</button>
         </div>
 
         <div class="card">
@@ -253,6 +282,7 @@ footer {
             <h3>Coffee</h3>
             <p>Strong coffee flavour</p>
             <p class="price">₹110</p>
+            <button class="order-btn" onclick="orderNow('Coffee',110)">Order Now</button>
         </div>
 
         <div class="card">
@@ -260,6 +290,7 @@ footer {
             <h3>Malai Kulfi</h3>
             <p>Traditional Indian delight</p>
             <p class="price">₹80</p>
+            <button class="order-btn" onclick="orderNow('Malai Kulfi',80)">Order Now</button>
         </div>
 
         <div class="card">
@@ -267,6 +298,7 @@ footer {
             <h3>Pineapple</h3>
             <p>Tropical fruit flavour</p>
             <p class="price">₹90</p>
+            <button class="order-btn" onclick="orderNow('Pineapple',90)">Order Now</button>
         </div>
 
         <div class="card">
@@ -274,21 +306,23 @@ footer {
             <h3>Rajbhog</h3>
             <p>Royal Indian flavour</p>
             <p class="price">₹130</p>
+            <button class="order-btn" onclick="orderNow('Rajbhog',130)">Order Now</button>
         </div>
 
         <div class="card">
-            <img src="https://thancosserver.thancosnatural.com/uploads/products/kesar-pista-saffron-pistachio-indulgence.webp"
-                alt="Kesar Pista">
+            <img src="https://thancosserver.thancosnatural.com/uploads/products/kesar-pista-saffron-pistachio-indulgence.webp" alt="Kesar Pista">
             <h3>Kesar Pista</h3>
             <p>Saffron and pistachio</p>
             <p class="price">₹140</p>
+            <button class="order-btn" onclick="orderNow('Kesar Pista',140)">Order Now</button>
         </div>
 
         <div class="card">
-            <img src="https://wellscdn.com/content/blue-bunny/product/scoop/1fc10cb2-44b7-424f-b15a-aa9a1bd2b056/chunky-chocolate-chip-v1.png"alt="Choco Chip">
+            <img src="https://wellscdn.com/content/blue-bunny/product/scoop/1fc10cb2-44b7-424f-b15a-aa9a1bd2b056/chunky-chocolate-chip-v1.png" alt="Choco Chip">
             <h3>Choco Chip</h3>
             <p>Chocolate chip magic</p>
             <p class="price">₹120</p>
+            <button class="order-btn" onclick="orderNow('Choco Chip',120)">Order Now</button>
         </div>
 
         <div class="card">
@@ -296,6 +330,7 @@ footer {
             <h3>Watermelon</h3>
             <p>Refreshing fruity flavour</p>
             <p class="price">₹80</p>
+            <button class="order-btn" onclick="orderNow('Watermelon',80)">Order Now</button>
         </div>
 
         <div class="card">
@@ -303,6 +338,7 @@ footer {
             <h3>Royal Falooda</h3>
             <p>Rich royal dessert</p>
             <p class="price">₹150</p>
+            <button class="order-btn" onclick="orderNow('Royal Falooda',150)">Order Now</button>
         </div>
 
     </div>
@@ -321,6 +357,17 @@ footer {
     <p>© 2026 Cream Castle | All Rights Reserved</p>
     <p>Made with ❤️ for Ice Cream Lovers</p>
 </footer>
+
+<script>
+function orderNow(name, price) {
+    alert(
+        "Thank you for choosing Cream Castle! 🍦\n\n" +
+        "Ice Cream: " + name +
+        "\nPrice: ₹" + price +
+        "\n\nYour order has been selected!"
+    );
+}
+</script>
 
 </body>
 </html>
